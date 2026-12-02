@@ -64,9 +64,12 @@ const pavitra = {
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ VYUHA.AI
+### 🛡️ [VYUHA.AI](https://github.com/Akshu121796/VYUHA-AI)
 **Vulnerability & Yield-driven Unified Hardening Assistant**
-<sub>🏅 Hack4Humanity 2026 Finalist</sub>
+<sub>🏅 Hack4Humanity 2026 Finalist · 👥 Team project</sub>
+
+<a href="https://vyuha-ai-virid.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
+<a href="https://github.com/Akshu121796/VYUHA-AI"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 - End-to-end cybersecurity platform using **NVD / CISA / EPSS** threat intel to rank CVEs by business impact
 - **Hybrid Risk Intelligence Engine** (CVSS + exploitability + attack-path analysis with NetworkX), cutting analyst triage time by **25–30%**
@@ -80,9 +83,11 @@ const pavitra = {
 </td>
 <td width="50%" valign="top">
 
-### 💰 Arth Saathi
+### 💰 [Arth Saathi](https://github.com/manikkDev/Enigma_CyberPookies)
 **Privacy-Preserving Financial Risk Platform**
-<sub>🥇 Enigma 5.0 Winner (Fintech)</sub>
+<sub>🥇 Enigma 5.0 Winner (Fintech) · 👥 Team project</sub>
+
+<a href="https://github.com/manikkDev/Enigma_CyberPookies"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 - **Horizontal Federated Learning** (FedAvg, FedProx, FedAdam) across 5 simulated banks with Flower + PyTorch, raising PR-AUC from **0.656 → 0.684**
 - **Differential Privacy** + pseudonymous **Neo4j** fraud-ring analysis
