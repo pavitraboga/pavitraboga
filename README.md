@@ -85,7 +85,7 @@ const pavitra = {
 **Privacy-Preserving Financial Risk Platform**
 <sub>🥇 Enigma 5.0 Winner (Fintech) · 👥 Team project</sub>
 
-<a href="https://github.com/manikkDev/Enigma_CyberPookies"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
+<a href="https://github.com/pavitraboga/Arth_Saathi.git"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 - **Horizontal Federated Learning** (FedAvg, FedProx, FedAdam) across 5 simulated banks with Flower + PyTorch, raising PR-AUC from **0.656 → 0.684**
 - **Differential Privacy** + pseudonymous **Neo4j** fraud-ring analysis
