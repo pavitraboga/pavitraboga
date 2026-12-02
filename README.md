@@ -1,3 +1,4 @@
+
 <!-- ============ HEADER BANNER ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pavitra%20Boga&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Hackathon%20Winner&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Pavitra Boga banner"/>
@@ -6,7 +7,7 @@
 <!-- ============ TYPING ANIMATION ============ -->
 <p align="center">
   <a href="https://github.com/pavitraboga">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Engineering+%40+SIES+GST+%7C+CGPA+9.58;Winner+%E2%80%94+Enigma+5.0+Hackathon+(Fintech);Building+with+React%2C+Next.js+%26+Node.js;Federated+Learning+%E2%80%A2+RAG+%E2%80%A2+Cybersecurity;Open+to+SDE+%2F+Full-Stack+Internships!" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+AI%2FML+Enthusiast;Winner+%E2%80%94+Enigma+5.0+Hackathon+(Fintech);Building+with+React%2C+Next.js+%26+Node.js;Federated+Learning+%E2%80%A2+RAG+%E2%80%A2+Cybersecurity;Open+to+SDE+%2F+Full-Stack+Internships!" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -26,13 +27,11 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Computer Engineering student at SIES Graduate School of Technology, Navi Mumbai** (CGPA **9.58/10**, Class of 2028) who loves turning ideas into working products, fast. Most of what I build starts at a hackathon and ends up as a full-stack app with an AI layer on top.
+I'm a developer who loves turning ideas into working products, fast. Most of what I build starts at a hackathon and ends up as a full-stack app with an AI layer on top.
 
 ```js
 const pavitra = {
   role:        "Full-Stack Developer & AI/ML Enthusiast",
-  education:   "B.Tech Computer Engineering @ SIES GST (2024 – 2028)",
-  cgpa:        9.58,
   experience:  "Web Developer Intern @ RVTechLearn",
   focus:       ["Full-Stack Web", "Privacy-Preserving ML", "Cybersecurity", "IoT"],
   hackathons:  "🏆 Enigma 5.0 Winner • Hack4Humanity 2026 Finalist • Samved Top Finalist",
@@ -54,7 +53,6 @@ const pavitra = {
 | 🥇 | **Winner: Enigma 5.0 Hackathon** (Fintech Track) | Arth Saathi: privacy-preserving financial risk platform |
 | 🏅 | **Finalist: Hack4Humanity 2026** (Cybersecurity Track) | VYUHA.AI: AI-driven vulnerability prioritization |
 | 🏅 | **Top Finalist: Samved Hackathon** | IoT safety monitoring for confined environments |
-| 🎓 | **CGPA 9.58 / 10** | B.Tech Computer Engineering, SIES GST |
 
 ---
 
