@@ -64,7 +64,7 @@ const pavitra = {
 
 ### 🛡️ [VYUHA.AI](https://github.com/Akshu121796/VYUHA-AI)
 **Vulnerability & Yield-driven Unified Hardening Assistant**
-<sub>🏅 Hack4Humanity 2026 Finalist · 👥 Team project</sub>
+<sub>🏅 Hack4Humanity 2026 Finalist 
 
 <a href="https://vyuha-ai-virid.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
 <a href="https://github.com/Akshu121796/VYUHA-AI"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
@@ -83,7 +83,7 @@ const pavitra = {
 
 ### 💰 [Arth Saathi](https://github.com/manikkDev/Enigma_CyberPookies)
 **Privacy-Preserving Financial Risk Platform**
-<sub>🥇 Enigma 5.0 Winner (Fintech) · 👥 Team project</sub>
+<sub>🥇 Enigma 5.0 Winner (Fintech) 
 
 <a href="https://github.com/pavitraboga/Arth_Saathi.git"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
@@ -158,7 +158,7 @@ const pavitra = {
 **Web Developer Intern**, *RVTechLearn*, Mumbai · *July 2025*
 - Developed and enhanced **two responsive web applications** (frontend, UI, feature integration)
 - Built **reusable components** and improved responsiveness & cross-browser compatibility
-- Collaborated with the team to debug frontend issues and ship pages aligned with project requirements
+- Debugged frontend issues and ship pages aligned with project requirements
 
 ---
 
