@@ -149,6 +149,12 @@ const pavitra = {
 
 ## 💼 Experience
 
+**Software Engineering Intern – ERP & Procurement Automation**, *Sarveksha Realty and Inframine LLP*, Mumbai · *July 2026 – Present*
+- Developed custom ERP procurement and vendor management modules using **Python, Frappe Framework, ERPNext and MariaDB**
+- Implemented **Maker-Checker workflows** with role-based access control (RBAC) for purchase order approvals
+- Built automated **Proforma Invoice generation**, tax calculations and multi-entity procurement workflows
+- Integrated payment tracking and automated PDF generation for procurement documentation
+
 **Web Developer Intern**, *RVTechLearn*, Mumbai · *July 2025*
 - Developed and enhanced **two responsive web applications** (frontend, UI, feature integration)
 - Built **reusable components** and improved responsiveness & cross-browser compatibility
