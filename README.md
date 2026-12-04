@@ -27,8 +27,6 @@
 
 ## 👩‍💻 About Me
 
-I'm a developer who loves turning ideas into working products, fast. Most of what I build starts at a hackathon and ends up as a full-stack app with an AI layer on top.
-
 ```js
 const pavitra = {
   role:        "Full-Stack Developer & AI/ML Enthusiast",
