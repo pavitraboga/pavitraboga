@@ -30,7 +30,7 @@
 ```js
 const pavitra = {
   role:        "Full-Stack Developer & AI/ML Enthusiast",
-  experience:  "Web Developer Intern @ RVTechLearn",
+  experience:  "Web Developer Intern @ RVTechLearn, SDE Intern at Sarveksha Realty & Inframine LLP",
   focus:       ["Full-Stack Web", "Privacy-Preserving ML", "Cybersecurity", "IoT"],
   hackathons:  "🏆 Enigma 5.0 Winner • Hack4Humanity 2026 Finalist • Samved Top Finalist",
   lookingFor:  "SDE / Full-Stack / ML internships",
